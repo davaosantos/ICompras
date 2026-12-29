@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BroNotes">
+    <option name="plainNotes">
+      <list>
+        <option value="S-3 Data -&gt; Vai ser usado como backup, dos dados do container, pra se precisar subir de novo" />
+        <option value="Volume -&gt; Espelha uma pasta do host com a do container&#10;&#10;- ./data:/var/lib/postgresql/data -&gt; Da pasta data atual espelha a data do postgres" />
+      </list>
+    </option>
+  </component>
+</project>
